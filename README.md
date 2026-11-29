@@ -17,11 +17,11 @@ development and digital transformation**.
 
 ### Education
 
-| | |
-|---|---|
-| **MSc Human-Centered AI** (ongoing) | University of Gothenburg |
-| **BSc Information Systems** | University of Gothenburg |
-| **Bachelor's in Social Work** (Socionom) | Jönköping University |
+| | | |
+|---|---|---|
+| **Master's Programme in Human-Centered AI** | University of Gothenburg | ongoing |
+| **Bachelor of Science, major in Information Systems** | University of Gothenburg | 2026 |
+| **Bachelor of Social Work** (Socionom) | Jönköping University | 2024 |
 
 ### Experience
 

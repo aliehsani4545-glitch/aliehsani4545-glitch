@@ -1,77 +1,81 @@
-<h1 align="center">Ali Ahsani</h1>
-<h3 align="center">Systemvetare · Dataanalys & Systemutveckling · Göteborg 🇸🇪</h3>
+# Ali Ahsani
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ali-ahsani-646634230"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:aliahsani0097@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=aliehsani4545-glitch&style=for-the-badge&color=0e75b6" alt="Profile views" />
-</p>
+**Information Systems · Data Analytics · Software Development · Human-Centered AI**
+Gothenburg, Sweden
 
----
+I work where information systems meet the people who depend on them. I hold a
+BSc in Information Systems and a Bachelor's in Social Work, and I am now
+studying for a Master's in Human-Centered AI. My job as a social worker in the
+City of Gothenburg taught me how public-sector processes, case documentation
+and confidential data work in practice. I use that experience to build tools
+that are useful, transparent and careful with personal data.
 
-## 👤 Om mig
-
-```text
-🎓 Kandidat i Systemvetenskap    Göteborgs Universitet       2025
-🎓 Socionomprogrammet            Jönköping University         2024
-💼 Socialsekreterare             Göteborgs Stad              Aug 2024 – nu
-📍 Plats                         Göteborg, Sverige
-```
-
-Jag är en nyexaminerad systemvetare med en ovanlig kombination: teknisk kompetens inom dataanalys och systemutveckling, parad med en djup förståelse för människoorienterade system från min socionombakgrund. Det gör mig särskilt lämpad för roller inom **offentlig sektor**, **välfärdsteknik** och **GDPR-kritiska miljöer**.
+I'm looking for roles in **data analytics, systems analysis, software
+development and digital transformation**.
 
 ---
 
-## 🛠️ Teknisk stack
+### Education
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
+| | | |
+|---|---|---|
+| **Master's Programme in Human-Centered AI** | University of Gothenburg | ongoing |
+| **Bachelor of Science, major in Information Systems** | University of Gothenburg | 2026 |
+| **Bachelor of Social Work** (Socionom) | Jönköping University | 2024 |
 
----
+### Experience
 
-## 📂 Projekt
-
-### 🔐 [secure-decision-flow](https://github.com/aliehsani4545-glitch/secure-decision-flow)
-> GDPR-säkert beslutsflödessystem för känsliga verksamheter  
-> `TypeScript` `Docker` `Säkerhet`
-
-### 🔍 [Auditor-Veritas-MVP](https://github.com/aliehsani4545-glitch/Auditor-Veritas-MVP)
-> MVP för automatiserad verifiering och granskning av data  
-> `JavaScript` `Node.js` `REST API`
-
-### 🛡️ [verifiera-trust-hub](https://github.com/aliehsani4545-glitch/verifiera-trust-hub)
-> Förtroendebaserad verifieringsplattform  
-> `TypeScript` `API-integration`
+**Social Worker**, City of Gothenburg (Göteborgs Stad), intake unit
+Case assessment and documentation under strict confidentiality rules, with
+daily work in the municipality's case-management systems.
 
 ---
 
-## 📊 GitHub Stats
+### Technical skills
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aliehsani4545-glitch&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliehsani4545-glitch&layout=compact&theme=tokyonight&hide_border=true" height="150" />
-</p>
+| Area | Tools |
+|---|---|
+| Languages | Python, SQL, JavaScript, TypeScript |
+| Data analysis | pandas, NumPy, Matplotlib, Seaborn, Excel |
+| Frameworks | React, Next.js, Node.js / Express, FastAPI, Flutter |
+| Databases | PostgreSQL, SQLite, Prisma ORM, Supabase |
+| Engineering | Git, REST API design and integration, Docker Compose, automated testing (Vitest, pytest) |
+
+### Interests
+
+- **Human-centered AI:** decision support that keeps people in control,
+  explainable outputs, and AI in public-sector services.
+- **Privacy-aware architecture:** data minimisation, tamper-evident logging
+  and local-first processing of sensitive documents.
+- **Digital transformation in the public sector:** turning manual,
+  document-heavy workflows into reliable systems.
 
 ---
 
-## 🎯 Just nu
+### Selected projects
 
-- 🔭 Bygger portföljprojekt inom **dataanalys och maskininlärning**
-- 📚 Fördjupar mig i **MLOps och produktionssätt av ML-modeller**
-- 🤝 Öppen för **junior roller** inom dataanalys, systemutveckling eller verksamhetsutveckling
+**[Omega Prime X](https://github.com/aliehsani4545-glitch/Omega-Prime)**: Equity research pipeline prototype
+TypeScript monorepo with a Fastify API, a Next.js dashboard, scoring and
+causal-graph engines, and a leakage-checked backtest. It runs on simulated
+data and has 40 automated tests.
+`TypeScript` `Node.js` `Next.js` `Vitest` `PostgreSQL`
+
+**[Auditor Veritas](https://github.com/aliehsani4545-glitch/Auditor-Veritas-MVP)**: Tamper-evident audit log API (MVP)
+REST API that records personal-data processing events in a Merkle tree, with
+crypto-shredding for erasure requests and TOTP-protected API key rotation.
+`JavaScript` `Express` `Supabase/PostgreSQL` `React`
+
+**[MottagDocs](https://github.com/aliehsani4545-glitch/MottagDocs)**: Offline document toolkit
+Merge PDFs and convert Word↔PDF and images→PDF entirely in the browser. It is
+a single HTML file, and a strict Content-Security-Policy blocks network access,
+so documents never leave the machine.
+`JavaScript` `pdf-lib` `PDF.js` `Privacy by design`
+
+Every project README states its status (prototype, MVP or experiment) and
+its known limitations.
 
 ---
 
-<p align="center">
-  <i>"Teknologi är mest kraftfull när den är byggd med förståelse för människor."</i>
-</p>
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/ali-ahsani-646634230) · [aliahsani0097@outlook.com](mailto:aliahsani0097@outlook.com)
